@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Taibaa ❤️</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(135deg, #ffe5ec, #fff5f7, #fce1e4);
+        overflow: hidden;
+        color: #4a2630;
+    }
+
+    .hearts span {
+        position: fixed;
+        bottom: -30px;
+        font-size: 20px;
+        animation: float 7s linear infinite;
+        opacity: 0.6;
+    }
+
+    .hearts span:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .hearts span:nth-child(2) { left: 25%; animation-delay: 2s; }
+    .hearts span:nth-child(3) { left: 45%; animation-delay: 4s; }
+    .hearts span:nth-child(4) { left: 65%; animation-delay: 1s; }
+    .hearts span:nth-child(5) { left: 85%; animation-delay: 3s; }
+
+    @keyframes float {
+        0% {
+            transform: translateY(0) rotate(0deg);
+        }
+        100% {
+            transform: translateY(-110vh) rotate(360deg);
+        }
+    }
+
+    .card {
+        width: 90%;
+        max-width: 430px;
+        padding: 35px 25px;
+        text-align: center;
+        background: rgba(255,255,255,0.88);
+        border-radius: 25px;
+        box-shadow: 0 15px 40px rgba(120, 50, 70, 0.18);
+        position: relative;
+        z-index: 2;
+        animation: appear 1.2s ease;
+    }
+
+    @keyframes appear {
+        from {
+            opacity: 0;
+            transform: translateY(30px) scale(0.95);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+    }
+
+    .small {
+        font-size: 14px;
+        letter-spacing: 2px;
+        color: #b45b70;
+    }
+
+    h1 {
+        margin: 10px 0;
+        font-size: 38px;
+        color: #a83d59;
+    }
+
+    .line {
+        width: 70px;
+        height: 3px;
+        background: #d96c86;
+        margin: 15px auto 25px;
+        border-radius: 10px;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 1.7;
+        margin: 14px 0;
+    }
+
+    .compliment {
+        background: #fff0f3;
+        padding: 18px;
+        border-radius: 18px;
+        margin: 20px 0;
+    }
+
+    .compliment p {
+        margin: 7px 0;
+    }
+
+    .highlight {
+        color: #b63858;
+        font-weight: 600;
+    }
+
+    button {
+        border: none;
+        background: #c94f6c;
+        color: white;
+        padding: 13px 25px;
+        border-radius: 30px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 12px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        background: #ad3e59;
+    }
+
+    #message {
+        display: none;
+        margin-top: 20px;
+        font-size: 17px;
+        animation: appear 0.7s ease;
+    }
+
+    .signature {
+        margin-top: 25px;
+        font-size: 14px;
+        color: #8c5a66;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+    <span>❤️</span>
+    <span>♡</span>
+    <span>💗</span>
+    <span>♡</span>
+    <span>❤️</span>
+</div>
+
+<div class="card">
+
+    <div class="small">A LITTLE SOMETHING FOR</div>
+
+    <h1>Taibaa 🌷</h1>
+
+    <div class="line"></div>
+
+    <p>
+        Okay... I know we're still getting to know each other,
+        but I couldn't help noticing something.
+    </p>
+
+    <div class="compliment">
+
+        <p>✨ Your <span class="highlight">smile</span> is genuinely beautiful.</p>
+
+        <p>🌸 You have that kind of beauty that doesn't need much effort.</p>
+
+        <p>💫 And there's something about your confidence and the way
+        you carry yourself that makes you even more attractive.</p>
+
+        <p>☕ Maybe it's the café-hopping, the love for sports,
+        driving around or even your cooking...</p>
+
+        <p>
+            But honestly, I think it's your
+            <span class="highlight">overall vibe</span>
+            that makes you interesting.
+        </p>
+
+    </div>
+
+    <p>
+        So instead of just giving you compliments,
+        I'd rather actually <span class="highlight">get to know you</span>.
+    </p>
+
+    <p>
+        Let's talk, laugh about random things,
+        share our stories, maybe discover some common interests
+        and spend a little time together. ❤️
+    </p>
+
+    <button onclick="showMessage()">
+        One little thing...
+    </button>
+
+    <div id="message">
+        <p>
+            I don't want to rush anything or put a label on it.
+            Let's just enjoy talking to each other,
+            see how well we connect,
+            and let this friendship go wherever it naturally takes us. 🌷
+        </p>
+
+        <p>
+            <b>Maybe it'll become a really beautiful friendship...
+            and who knows what happens after that? 😉</b>
+        </p>
+    </div>
+
+    <div class="signature">
+        Made with a little effort, just for you ❤️
+    </div>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
